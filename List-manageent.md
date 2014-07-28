@@ -36,7 +36,7 @@ The list refers to <code>cosmos.rbac.object.role</code> object and <code>list-de
 
 {
     "name": "widget_role.html",
-    "template": "<label>Test</label><div ng-repeat=\"column in listConfiguration.columns\">{{item[column.name]}}</div>"
+    "template": "<div ng-repeat=\"column in listConfiguration.columns\">{{item[column.name]}}</div>"
 }
 
 {
