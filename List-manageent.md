@@ -30,7 +30,7 @@ The list refers to <code>cosmos.rbac.object.role</code> object and <code>list-de
     <div> \
         <error ng-include=\" 'widget_error_banner.html' \" /></div> \
        <h3>{{listConfiguration.title}}</h3> \
-       <div class=\"left-col\"></div><div class=\"right-col\" ng-include=\" 'widget_role_list.html' \" > \
+       <div class=\"left-col\"></div><div class=\"right-col\" ng-include=\" 'widget_role.html' \" > \
     </div>"
 }
 
