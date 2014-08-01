@@ -50,3 +50,46 @@ The list refers to <code>cosmos.rbac.object.role</code> object and <code>list-de
 ```
 
 The list configuration data is stored in <code>$scope.listConfiguration</code> which can be referred from the templates.
+
+List creation form
+------------------
+
+Here is the form to create a list from UI:
+
+```
+{  
+   "name":"listmgmt",
+   "title":"List management",
+   "fields":[  
+      {  
+         "type":"text",
+         "name":"objectName",
+         "title":"Object name"
+      },
+      {  
+         "type":"text",
+         "name":"title",
+         "title":"Title"
+      },
+      {  
+         "type":"text",
+         "name":"widgetName",
+         "title":"Widget name"
+      },
+      {  
+         "title":"Columns",
+         "type":"textarea",
+         "options":{  
+
+         },
+         "name":"columns"
+      }
+   ],
+   "onsuccess":{  
+      "type":"message",
+      "value":"Thank you"
+   },
+   "action":"userdata.listconfigurations",
+   "type":"form",
+}
+```
