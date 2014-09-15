@@ -20,19 +20,7 @@ Applications [cosmos.applications]
     "license": "MIT",
     "version": "0.00.001.00",
     "settings": {
+            "indexPageId": "5415d55d8c66ab1f2e740541"        
     }
 }
-```
-
-
-
-App Settings:
-
-```
-    {
-        "appId": "2ffd756e73177b96ca77573644bb29bb",
-        "settings": {
-            "indexPageId": "5415d55d8c66ab1f2e740541"
-        }
-    }
 ```
