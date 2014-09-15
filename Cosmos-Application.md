@@ -1,3 +1,12 @@
+Global Settings [cosmos.globalsettings]:
+
+```
+{
+    "defaultappid": "2ffd756e73177b96ca77573644bb29bb"
+}
+```
+
+Applications [cosmos.applications]
 
 ```
 {
@@ -13,4 +22,17 @@
     "settings": {
     }
 }
+```
+
+
+
+App Settings:
+
+```
+    {
+        "appId": "2ffd756e73177b96ca77573644bb29bb",
+        "settings": {
+            "indexPageId": "5415d55d8c66ab1f2e740541"
+        }
+    }
 ```
