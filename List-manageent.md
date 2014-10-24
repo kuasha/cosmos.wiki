@@ -57,39 +57,86 @@ List creation form
 Here is the form to create a list from UI:
 
 ```
-{  
-   "name":"listmgmt",
-   "title":"List management",
-   "fields":[  
-      {  
-         "type":"text",
-         "name":"objectName",
-         "title":"Object name"
-      },
-      {  
-         "type":"text",
-         "name":"title",
-         "title":"Title"
-      },
-      {  
-         "type":"text",
-         "name":"widgetName",
-         "title":"Widget name"
-      },
-      {  
-         "title":"Columns",
-         "type":"textarea",
-         "options":{  
-
-         },
-         "name":"columns"
-      }
-   ],
-   "onsuccess":{  
-      "type":"message",
-      "value":"Thank you"
-   },
-   "action":"userdata.listconfigurations",
-   "type":"form",
+{
+    "name": "listconfiguration",
+    "title": "List configuration",
+    "fields": [
+        {
+            "type": "input",
+            "name": "title",
+            "title": "Title"
+        },
+        {
+            "type": "input",
+            "name": "objectName",
+            "title": "Object name"
+        },
+        {
+            "type": "lookup",
+            "options": {
+                "saveValueOnly": true,
+                "lookups": [
+                    {
+                        "url": "/service/cosmos.widgets/?columns=name",
+                        "ref": "widget",
+                        "lookupname": "Template",
+                        "value": "name",
+                        "title": "name"
+                    }
+                ],
+                "hideRefType": true
+            },
+            "name": "widgetName",
+            "title": "List Widget"
+        },
+        {
+            "fields": [
+                {
+                    "type": "input",
+                    "name": "title",
+                    "title": "Title"
+                },
+                {
+                    "type": "input",
+                    "name": "name",
+                    "title": "Name"
+                },
+                {
+                    "type": "lookup",
+                    "options": {
+                        "saveValueOnly": true,
+                        "lookups": [
+                            {
+                                "url": "/service/cosmos.widgets/?columns=name",
+                                "ref": "widget",
+                                "lookupname": "Template",
+                                "value": "name",
+                                "title": "name"
+                            }
+                        ],
+                        "hideRefType": true
+                    },
+                    "name": "widget",
+                    "title": "Widget"
+                },
+                {
+                    "type": "checkbox",
+                    "options": {},
+                    "name": "showInList",
+                    "title": "Show in list"
+                }
+            ],
+            "type": "array",
+            "options": {},
+            "name": "columns",
+            "title": "Columns"
+        }
+    ],
+    "onsuccess": {
+        "type": "message",
+        "value": "List configuration has been saved"
+    },
+    "action": "/service/cosmos.listconfigurations",
+    "type": "form"
 }
 ```
