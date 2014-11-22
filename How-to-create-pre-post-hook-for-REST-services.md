@@ -1,0 +1,1 @@
+REST services support GET/POST/PUT/DELETE methods and hooks can be added before/after the operations.
