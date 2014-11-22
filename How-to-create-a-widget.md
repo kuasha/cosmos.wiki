@@ -1,0 +1,1 @@
+Widget is mostly html but partials of AngularJS will work out of the box.
