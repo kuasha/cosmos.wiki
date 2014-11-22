@@ -1,0 +1,1 @@
+Lists in a page or other items can be refreshed automatically when data is changed.
