@@ -1,0 +1,1 @@
+REST services can be invoked using any language like Python, Java, C# etc or any other language with a good HTTP library.
