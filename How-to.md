@@ -1,3 +1,5 @@
+A basic shopping cart has been created to demonstrate a Cosmos application.
+ 
 ###Basic functionality
 
 How to create a custom service
