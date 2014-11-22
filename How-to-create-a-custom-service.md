@@ -1,0 +1,1 @@
+When an application requires custom service it can be added as tornado request handlers. It is recommended to use the data service provided by the framework.
