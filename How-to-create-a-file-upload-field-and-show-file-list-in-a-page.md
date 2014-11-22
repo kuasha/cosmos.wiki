@@ -1,0 +1,1 @@
+File upload and list feature is available out of the box.
