@@ -3,7 +3,6 @@ To create an observer we first need a function that accepts object_service, obje
 ```
 from tornado import gen
 from cosmos.rbac.object import AccessType
-from cosmos.service import OBSERVER_PRE_PROCESSOR, OBSERVER_POST_PROCESSOR
 import logging
 
 @gen.coroutine
@@ -19,6 +18,9 @@ Then we need to insert an entry in the observers array in settings.py or prefera
  
 
 ```
+from cosmos.rbac.object import AccessType
+from cosmos.service import OBSERVER_PRE_PROCESSOR, OBSERVER_POST_PROCESSOR
+
 observers = [
     {
         "function": before_insert_update_products,
