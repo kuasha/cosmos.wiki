@@ -3,10 +3,9 @@ To update an existing file you may do something like:
 ```
     function updateFile (collectionName, fileId, content, contentType, fileName){
         var formData = new FormData();
-        var content = '<a id="a"><b id="b">hey!</b></a>'; // the body of the new file...
         var blob = new Blob([content], { type: contentType});
 
-        formData.append("uploadedfile", blob, "filename.xml");
+        formData.append("uploadedfile", blob, fileName);
 
         var request = new XMLHttpRequest();
         request.open("PUT", "/gridfs/"+collectionName+"/"+fileId+"/");
