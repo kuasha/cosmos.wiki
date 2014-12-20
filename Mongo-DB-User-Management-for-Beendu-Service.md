@@ -2,12 +2,12 @@ We need two types of user to operate Beendu Service
 1. Beendu deployer database user admin. This should be create dfrom localhost of the database
 
 ```
-use admin
+use www
 db.createUser(
   {
     user: "siteUserAdmin",
     pwd: "reallyStrongPa$$w0rd!",
-    roles: [ { role: "userAdminAnyDatabase", db: "admin" } ]
+    roles: [ { role: "userAdminAnyDatabase", db: "www" } ]
   }
 )
 ```
