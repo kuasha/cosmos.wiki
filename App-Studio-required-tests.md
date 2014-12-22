@@ -14,7 +14,7 @@
 ## App Designer page tests
 
 * Page loads all application items and shows in different tabs properly
-*User can refresh application item using refresh button
+* User can refresh application item using refresh button
 * User can create, edit, set default and delete Page
 * User can create, edit and delete Form
 * User can create, edit and delete List
