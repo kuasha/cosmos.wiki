@@ -71,3 +71,14 @@
 ### User can set widget name and template for the widget
 ### User can save/ cancel editing widget
 
+## Menu designer page tests
+### User can set brand title and link for the menu
+### User can set menu type (top fixed or side bar) for the menu
+### User can add menu items of type link/ inline widget
+### User can set css for menu item
+### User can set template (widget text) for inline widget menu item
+### User can set label and link for link type menu item
+### User can save or cancel menu editing
+
+
+
