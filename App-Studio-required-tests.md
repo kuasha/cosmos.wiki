@@ -55,3 +55,19 @@
 ### User can enable or disable the "Show in list" option for any column
 ### User can save or cancel list editing
 
+## Chart designer page tests
+
+### User can create a bar/line/pie chart
+### User can set margin, width, height of the chart
+### User can enable "Accept query parameter as filter" option for the chart
+### User can save/ cancel chart design
+
+## Item View designer page tests
+
+### User can set page id, object name and columns to load for the item view
+### User can save / cancel designing the item view
+
+## Widget designer page tests
+### User can set widget name and template for the widget
+### User can save/ cancel editing widget
+
