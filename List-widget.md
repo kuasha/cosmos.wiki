@@ -1,0 +1,10 @@
+```
+    {
+        "name": "cosmos.basiclist.html",
+        "template": "<div>\n<error ng-include=\" 'cosmos.widget_error_banner.html' \" />\n</div>\n<h3 ng-if=\"listConfiguration.showTitle\">{{listConfiguration.title}}</h3>\n<div class=\"left-col\">\n</div>\n<div class=\"row\">\n  <div class=\"col-xs-4\">\n    <input class=\"form-control\" ng-show=\"listConfiguration.allowClientFilter\" type=\"search\" ng-model=\"filterQuery\" ng-model-options=\"{ debounce:500 }\" placeholder=\"search\" />\n  </div>\n</div>\n\n<table class=\"table table-hover right-col\">\n    <thead>\n        <tr>\n            <th ng-repeat=\"column in listConfiguration.columns\" ng-if=\"column.showInList\">{{column.title}}</th>\n            <th ng-if=\"listConfiguration.editable && listConfiguration.itemeditor_id\">&nbsp;</th>\n        </tr>\n    </thead>\n    <tbody>\n        <tr ng-repeat=\"item in data | filter:filterQuery\">\n            <td ng-repeat=\"column in listConfiguration.columns\" ng-click=\"showListItemDetails(item, listConfiguration)\" ng-if=\"column.showInList\">\n                <div ng-if=\"column.widget && column.widget.length>0\" ng-include=\"column.widget\">\n                </div>                \n                \n                <div ng-if=\"!column.widget\">\n                    {{item[column.name]}}\n                </div>\n                \n            </td>\n            <td ng-if=\"listConfiguration.editable &&listConfiguration.itemeditor_id\">\n                <button ng-if=\"!editInNewPage\" ng-click=\"editListItem(item, listConfiguration)\" class=\"btn btn-sm btn-primary\">Edit</button>\n                <a ng-if=\"editInNewPage\" href=\"#/a/admin/forms/{{listConfiguration.itemeditor_id}}/{{item._id}}\">Edit</a>\n            </td>\n        </tr>\n    </tbody>\n</table>",
+        "modifytime": "2014-12-13 10:27:41.871090",
+        "owner": "5415b4b7d70af3e2078df1c1",
+        "_id": "544a722eedb05831be77e51c",
+        "createtime": "2014-10-26 18:18:16.773176"
+    }
+```
