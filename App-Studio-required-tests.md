@@ -80,5 +80,20 @@
 ### User can set label and link for link type menu item
 ### User can save or cancel menu editing
 
+## Source code designer page tests
+### User can set file name, module name and source code
+### Verify that server loads the source code on load
+### User can save/ cancel editing source file
+
+## Interceptors designer page tests
+### User can set object name, module name, function name, interceptor type (pre/post) and access types for interceptor 
+### Verify the interceptor is invoked or the object
+### User can save/ cancel editing interceptor
+
+## Endpoints designer page tests
+
+### User can set uri pattern, handler module and handler name for the endpoint
+### Verify server loads the endpoint by invoking the url and verifying the returned data
+### User can save/ cancel endpoint editing
 
 
