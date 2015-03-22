@@ -42,7 +42,7 @@ Create runserver.sh inside the application root beside the ```cosmosmain.py```. 
 #!/bin/bash
 
 # Assuming you have created virtualenv at /home/ubuntu/appenv/
-/home/ubuntu/appenv/bin/activate
+source /home/ubuntu/appenv/bin/activate
 
 # Run the cosmos service at port 8080
 python cosmosmain.py start-service 8080
