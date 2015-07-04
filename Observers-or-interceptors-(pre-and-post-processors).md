@@ -30,3 +30,27 @@ observers = [
     }
 ]
 ```
+
+Interceptor definitions can be loaded from database. The default name for interceptor object is `cosmos.interceptors`. Here is a sample interceptor:
+
+```
+    {
+        "interceptor_name": "after_order_insert",
+        "interceptor_module": "orderprocessors",
+        "app_id": "89811d60ea702d114fb3b258f2e309e2",
+        "access": [
+            "INSERT"
+        ],
+        "object_name": "orders",
+        "interceptor_type": 1        
+    }
+```
+
+All fields except the `app_id` is required. The `app_id` is used by designer to show and package interceptors for the app. When possible it is recommended that you use it. The field `interceptor_type` may have value 0 for pre-processor and 1 for post-processor. These are defines as:
+
+```
+OBSERVER_PRE_PROCESSOR = 0
+OBSERVER_POST_PROCESSOR = 1
+```
+
+While the observers in this example are intuitively defined in a file those functions can be put in database. Look for sourcefiles topic in the wiki.
